@@ -1,0 +1,15 @@
+{
+  "name": "Porudžbine Poslastičarnica",
+  "short_name": "Porudžbine",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fff0f6",
+  "theme_color": "#e83e8c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

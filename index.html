@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Porudžbine</title>
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e83e8c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Porudžbine">
+<link rel="apple-touch-icon" href="icon-192.png">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🍰 Porudžbine</h1>
+  <button id="dodajBtn">+</button>
+</header>
+
+<div id="filterContainer">
+  <button class="filterBtn" data-status="sve">Sve</button>
+  <button class="filterBtn" data-status="novo">Novo</button>
+  <button class="filterBtn" data-status="izrada">U izradi</button>
+  <button class="filterBtn" data-status="spremno">Spremno</button>
+</div>
+
+<!-- Modal za dodavanje porudžbine -->
+<div id="modal" class="modal">
+  <form id="orderForm" class="modal-content">
+    <h2>Nova porudžbina</h2>
+    <input type="text" id="ime" placeholder="Ime kupca" required>
+    <input type="text" id="prezime" placeholder="Prezime" required>
+    <input type="tel" id="telefon" placeholder="Broj telefona" required>
+    <input type="text" id="lokacija" placeholder="Lokacija / adresa">
+    <input type="text" id="proizvod" placeholder="Opis proizvoda" required>
+    <input type="date" id="datum" required>
+    <input type="file" id="slika" accept="image/*">
+    <button type="submit">Dodaj</button>
+    <button type="button" id="zatvori">Otkaži</button>
+  </form>
+</div>
+
+<ul id="lista"></ul>
+
+<script src="app.js"></script>
+</body>
+</html>
